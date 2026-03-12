@@ -10,8 +10,6 @@ Comprehensive Python analysis of Superstore sales data, featuring data cleaning,
 ## Overview
 This project explores sales data from a retail superstore to uncover trends and performance metrics across regions, categories, and products. The analysis was performed using **Python**, with a focus on **data cleaning, visualization, and actionable insights**.  
 
-This repo demonstrates skills that recruiters love: Python scripting, data manipulation, visualization, and business analysis.
-
 ---
 
 ## Key Insights
