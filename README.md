@@ -15,10 +15,12 @@ This repo demonstrates skills that recruiters love: Python scripting, data manip
 ---
 
 ## Key Insights
-- **Top-performing region:** East  
-- **Most profitable category:** Technology  
-- **Sales trends:** Steady growth across office supplies; spikes in holiday season for electronics  
-- **Actionable takeaway:** Focus marketing and inventory strategy on high-performing regions and categories  
+## Key Insights
+- **Top region by total sales:** West ($739,813.61)  
+- **Top region by total profit:** West ($110,798.82)  
+- **Top-performing category:** Technology ($839,893.28 in sales)  
+- **Sales trends:** Steady growth across Office Supplies; seasonal spikes for Electronics  
+- **Actionable takeaway:** Focus marketing and inventory strategy on high-performing regions and categories
 
 *(Insights are derived from the charts below.)*
 
